@@ -1,0 +1,1 @@
+* [Fast Computation of Fletcher Checksums](https://software.intel.com/en-us/articles/fast-computation-of-fletcher-checksums)
